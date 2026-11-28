@@ -3,213 +3,375 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MN Nice Trucking | Transportation & Freight Brokerage</title>
-<meta name="description" content="MN Nice Trucking provides transportation services, contracted Amazon load transportation, and freight brokerage. Contact us for your freight needs.">
+
+<title>MN Nice Trucking | Transportation & Logistics</title>
+
+<meta name="description" content="MN Nice Trucking offers transportation services, contracted Amazon load transportation, and freight brokerage solutions. Contact our team today.">
+
 <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 
 <body>
 
-<header>
+<!-- NAVIGATION -->
+<header class="header">
 <nav class="navbar">
-<a href="#home" class="logo">MN NICE <span>TRUCKING</span></a>
+<a href="#home" class="logo">
+MN NICE <span>TRUCKING</span>
+</a>
 
-<div class="nav-links">
+<button class="menu-toggle" id="menuToggle"
+aria-label="Open navigation menu"
+aria-expanded="false"
+aria-controls="navLinks">
+<span></span>
+<span></span>
+<span></span>
+</button>
+
+<div class="nav-links" id="navLinks">
 <a href="#home">Home</a>
-<a href="#about">About</a>
+<a href="#about">About Us</a>
 <a href="#services">Services</a>
 <a href="#gallery">Gallery</a>
 <a href="#contact">Contact</a>
 </div>
 
-<a href="tel:6124810199" class="nav-button">Call Us</a>
+<a href="tel:6124810199" class="nav-call">
+Call Us
+</a>
 </nav>
 </header>
 
 <main>
 
-<!-- HERO SECTION -->
+<!-- HERO -->
 <section class="hero" id="home">
+<img
+class="hero-image"
+src="PASTE_IMAGE_URL_1"
+alt="Semi truck traveling on a highway"
+>
+
+<div class="hero-overlay"></div>
+
 <div class="hero-content">
-<p class="eyebrow">MN NICE TRUCKING</p>
-<h1>Moving Freight.<br><span>Building Trust.</span></h1>
+<span class="eyebrow">MN NICE TRUCKING</span>
+
+<h1>Moving Freight.<br>
+<span>Building Trust.</span>
+</h1>
+
 <p>
-Reliable transportation and freight brokerage
-solutions to help keep businesses moving.
+Transportation and freight brokerage solutions
+focused on keeping businesses and shipments moving.
 </p>
+
 <div class="hero-buttons">
-<a href="#services" class="btn primary">Our Services</a>
-<a href="#contact" class="btn secondary">Contact Us</a>
+<a href="#services" class="btn btn-orange">
+Explore Our Services
+</a>
+
+<a href="#contact" class="btn btn-outline">
+Contact Our Team
+</a>
 </div>
+</div>
+
+<div class="hero-bottom">
+<span>TRANSPORTATION</span>
+<span>FREIGHT BROKERAGE</span>
+<span>LOGISTICS</span>
 </div>
 </section>
 
-<!-- INTRO -->
-<section class="intro section" id="about">
-<div class="intro-image">
-<img src="http://mnnicetrucking.com/wp-content/uploads/2020/10/t102-scaled.jpeg" alt="MN Nice Trucking transportation">
+<!-- COMPANY INTRODUCTION -->
+<section class="about section" id="about">
+<div class="about-image">
+<img
+src="PASTE_IMAGE_URL_2"
+alt="Commercial trucking and transportation"
+>
+<div class="image-label">
+<strong>MN NICE TRUCKING</strong>
+<span>Transportation & Freight Solutions</span>
+</div>
 </div>
 
-<div class="intro-text">
-<p class="eyebrow">WHO WE ARE</p>
-<h2>Transportation You Can Count On</h2>
+<div class="about-content">
+<span class="eyebrow">ABOUT OUR COMPANY</span>
+
+<h2>Transportation That Keeps Business Moving</h2>
+
 <p>
 MN Nice Trucking is a transportation and freight
-brokerage company focused on helping freight
-move efficiently and reliably.
+brokerage company dedicated to supporting the movement
+of freight and helping businesses with their shipping needs.
 </p>
+
 <p>
-We provide transportation services, including
-contracted Amazon load transportation, along
-with freight brokerage solutions.
+Our operations include contracted transportation
+of Amazon loads and freight brokerage services.
+We focus on communication, coordination, and dependable
+transportation solutions.
 </p>
-<a href="#contact" class="text-link">Work With Us →</a>
+
+<a href="#contact" class="text-link">
+Get in Touch →
+</a>
 </div>
 </section>
 
 <!-- SERVICES -->
 <section class="services section" id="services">
 <div class="section-heading">
-<p class="eyebrow">WHAT WE DO</p>
+<span class="eyebrow">WHAT WE OFFER</span>
 <h2>Our Services</h2>
-<p>Transportation and freight solutions for your business.</p>
+<p>
+Transportation and freight solutions to support
+different shipping needs.
+</p>
 </div>
 
 <div class="service-grid">
 
-<div class="service-card">
+<article class="service-card">
 <div class="service-icon">🚛</div>
 <h3>Truckload Transportation</h3>
 <p>
-Transportation services designed to move
-freight from pickup to delivery.
+Transportation services for moving freight
+between pickup and delivery locations.
 </p>
-</div>
+</article>
 
-<div class="service-card">
+<article class="service-card">
 <div class="service-icon">📦</div>
-<h3>Amazon Loads</h3>
+<h3>Amazon Contracted Loads</h3>
 <p>
-We provide contracted transportation
-services for Amazon loads.
+Transportation services for contracted Amazon
+loads as part of our freight operations.
 </p>
-</div>
+</article>
 
-<div class="service-card">
+<article class="service-card">
 <div class="service-icon">🤝</div>
 <h3>Freight Brokerage</h3>
 <p>
-Freight brokerage services that help connect
-shipping needs with transportation solutions.
+Freight brokerage solutions that help coordinate
+shipping needs with transportation providers.
 </p>
-</div>
+</article>
 
-<div class="service-card">
-<div class="service-icon">🚚</div>
-<h3>Freight Solutions</h3>
+<article class="service-card">
+<div class="service-icon">📍</div>
+<h3>Freight Coordination</h3>
 <p>
-Transportation coordination and freight
-solutions to support business shipping needs.
+Helping organize transportation arrangements
+and coordinate freight movement.
 </p>
-</div>
+</article>
 
 </div>
 </section>
 
-<!-- FEATURE SECTION -->
+<!-- AMAZON / TRANSPORTATION FEATURE -->
 <section class="feature">
 <div class="feature-image">
-<img src="http://mnnicetrucking.com/wp-content/uploads/2020/10/t103t-scaled.jpeg" alt="Truck and freight transportation">
+<img
+src="PASTE_IMAGE_URL_3"
+alt="Freight trailer at a distribution facility"
+>
 </div>
-<div class="feature-text">
-<p class="eyebrow">OUR APPROACH</p>
-<h2>Keeping Freight Moving</h2>
+
+<div class="feature-content">
+<span class="eyebrow">OUR TRANSPORTATION OPERATIONS</span>
+
+<h2>Supporting Freight Movement</h2>
+
 <p>
-Every shipment matters. We focus on communication,
-dependable service, and helping customers find
-transportation solutions that fit their needs.
+MN Nice Trucking handles contracted Amazon load
+transportation and also provides freight brokerage
+services. Our goal is to help coordinate freight
+movement with clear communication and professional service.
 </p>
-<a href="#contact" class="btn primary">Get In Touch</a>
+
+<a href="#contact" class="btn btn-orange">
+Contact Us
+</a>
 </div>
 </section>
 
 <!-- WHY CHOOSE US -->
 <section class="why-us section">
 <div class="section-heading">
-<p class="eyebrow">WHY MN NICE TRUCKING</p>
-<h2>A Partner for Your Freight Needs</h2>
+<span class="eyebrow">WHY WORK WITH US</span>
+<h2>A Transportation Partner You Can Contact</h2>
+<p>
+We understand the importance of keeping freight
+operations organized and communication clear.
+</p>
 </div>
 
 <div class="benefit-grid">
-<div>
-<h3>01. Communication</h3>
-<p>Clear communication throughout the transportation process.</p>
-</div>
 
-<div>
-<h3>02. Transportation Experience</h3>
-<p>Focused on the needs of freight transportation and logistics.</p>
-</div>
+<article class="benefit">
+<span>01</span>
+<h3>Clear Communication</h3>
+<p>
+We value keeping communication clear when
+coordinating transportation needs.
+</p>
+</article>
 
-<div>
-<h3>03. Multiple Solutions</h3>
-<p>Transportation and brokerage services in one place.</p>
-</div>
+<article class="benefit">
+<span>02</span>
+<h3>Multiple Services</h3>
+<p>
+Transportation and freight brokerage services
+to support different shipping requirements.
+</p>
+</article>
+
+<article class="benefit">
+<span>03</span>
+<h3>Business Focused</h3>
+<p>
+Focused on helping businesses coordinate
+freight transportation.
+</p>
+</article>
+
 </div>
 </section>
 
 <!-- GALLERY -->
 <section class="gallery section" id="gallery">
 <div class="section-heading">
-<p class="eyebrow">ON THE ROAD</p>
-<h2>Our Transportation Gallery</h2>
-<p>A look at the world of trucking and freight transportation.</p>
+<span class="eyebrow">OUR INDUSTRY</span>
+<h2>Trucking & Transportation</h2>
+<p>
+A look at the trucks, freight, and transportation
+industry we work in.
+</p>
 </div>
 
 <div class="gallery-grid">
-<img src="http://mnnicetrucking.com/wp-content/uploads/2020/11/p1-scaled.jpeg" alt="Semi truck on the highway">
-<img src="http://mnnicetrucking.com/wp-content/uploads/2026/07/PHOTO-2026-07-26-15-50-00.jpg" alt="Freight truck and trailer">
-<img src="http://mnnicetrucking.com/wp-content/uploads/2026/07/PHOTO-2026-07-26-15-48-57.jpg" alt="Truck transportation">
-<img src="http://mnnicetrucking.com/wp-content/uploads/2020/07/8B98EF60-5D4E-49BC-BA86-70637263513E-1980x1485.jpeg" alt="Freight logistics">
+<img src="PASTE_IMAGE_URL_4" alt="Semi truck on the road">
+<img src="PASTE_IMAGE_URL_5" alt="Commercial freight trailer">
+<img src="PASTE_IMAGE_URL_6" alt="Truck transportation and logistics">
 </div>
 </section>
 
 <!-- CONTACT -->
 <section class="contact section" id="contact">
-<div class="contact-content">
-<p class="eyebrow">LET'S WORK TOGETHER</p>
-<h2>Need Transportation or Freight Services?</h2>
+<div class="contact-info">
+<span class="eyebrow">GET IN TOUCH</span>
+
+<h2>Let's Talk About Your Freight Needs</h2>
+
 <p>
-Contact MN Nice Trucking to discuss your
-transportation or freight brokerage needs.
+Looking for transportation or freight brokerage
+services? Contact MN Nice Trucking to discuss
+your business needs.
 </p>
 
-<div class="contact-details">
-<p><strong>Phone:</strong>
+<div class="contact-item">
+<span class="contact-symbol">☎</span>
+<div>
+<strong>Phone</strong>
 <a href="tel:6124810199">612-481-0199</a>
-</p>
+</div>
+</div>
 
-<p><strong>Email:</strong>
+<div class="contact-item">
+<span class="contact-symbol">✉</span>
+<div>
+<strong>Email</strong>
 <a href="mailto:mnnicetrucking@gmail.com">
 mnnicetrucking@gmail.com
 </a>
-</p>
+</div>
 </div>
 
-<div class="contact-buttons">
-<a href="tel:6124810199" class="btn primary">Call Now</a>
-<a href="mailto:mnnicetrucking@gmail.com" class="btn secondary">Email Us</a>
+<a href="tel:6124810199" class="btn btn-orange">
+Call MN Nice Trucking
+</a>
 </div>
+
+<div class="contact-form-area">
+<h3>Send Us an Inquiry</h3>
+<p>Tell us a little about what you need.</p>
+
+<form id="contactForm">
+
+<label for="name">Your Name</label>
+<input
+type="text"
+id="name"
+name="name"
+placeholder="Enter your name"
+required
+>
+
+<label for="email">Your Email</label>
+<input
+type="email"
+id="email"
+name="email"
+placeholder="Enter your email"
+required
+>
+
+<label for="service">Service Needed</label>
+<select id="service" name="service" required>
+<option value="">Choose a service</option>
+<option>Truckload Transportation</option>
+<option>Freight Brokerage</option>
+<option>Amazon Load Transportation</option>
+<option>Other Inquiry</option>
+</select>
+
+<label for="message">Your Message</label>
+<textarea
+id="message"
+name="message"
+rows="5"
+placeholder="How can we help?"
+required
+></textarea>
+
+<button type="submit" class="btn btn-orange form-button">
+Send Inquiry
+</button>
+
+<p class="form-note">
+Your email application will open with your inquiry ready to send.
+</p>
+</form>
 </div>
 </section>
 
 </main>
 
-<footer>
-<a href="#home" class="logo">MN NICE <span>TRUCKING</span></a>
+<!-- FOOTER -->
+<footer class="footer">
+<a href="#home" class="logo">
+MN NICE <span>TRUCKING</span>
+</a>
+
 <p>Transportation & Freight Brokerage</p>
-<p>Phone: 612-481-0199</p>
-<p>© 2026 MN Nice Trucking. All rights reserved.</p>
+
+<div class="footer-links">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</div>
+
+<p class="copyright">
+© <span id="year"></span> MN Nice Trucking. All rights reserved.
+</p>
 </footer>
 
 </body>
